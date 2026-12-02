@@ -741,11 +741,12 @@ export function defaultCount(set) {
 const LONG_EXAM = 55;
 const longExam = set => (defaultCount(set) ?? 0) >= LONG_EXAM;
 
-// How many questions practice mode gives (SPEC 4.2; the owner's choices, 2026-11-02
-// and 2026-11-13): 10 on a phone, and 25 on a laptop (15 for a long exam),
-// never more than the set's questions per exam. null for every question.
+// How many questions practice mode gives (SPEC 4.2; the owner's choices, 2026-11-02,
+// 2026-11-13, and 2026-12-02): 10 on a phone, and 25 on a laptop, or a quarter of a
+// long exam (15 of 58 or 60, 20 of the NU1110 Final's 80), never more than the
+// set's questions per exam. null for every question.
 export function practiceCount(set, onPhone = phone.matches) {
-  const n = Math.min(onPhone ? 10 : longExam(set) ? 15 : 25, defaultCount(set) ?? set.questions.length);
+  const n = Math.min(onPhone ? 10 : longExam(set) ? Math.round(defaultCount(set) / 4) : 25, defaultCount(set) ?? set.questions.length);
   return n < set.questions.length ? n : null;
 }
 
@@ -776,7 +777,8 @@ export function timeLimitMs(set, count, s) {
 }
 
 // Returns false when no questions match the settings. scope: 'saved' for a
-// practice exam of saved questions (SPEC 11.7); otherwise it's worked out.
+// practice exam of saved questions (SPEC 11.7), 'gaps' for one of the study
+// guide's facts the student doesn't know yet (SPEC 11.3); otherwise it's worked out.
 export function startExam(set, settings = {}, scope = null) {
   const s = { ...DEFAULT_SETTINGS, ...settings };
   // A question with changing numbers gets its numbers now (vary.js), so the whole
@@ -843,7 +845,7 @@ function grade(st, reason, seen = new Set()) {
     setId: st.setId,
     title: st.title,
     reason,
-    scope: early && !['missed', 'saved'].includes(st.scope) ? 'part' : st.scope ?? 'full',
+    scope: early && !['missed', 'saved', 'gaps'].includes(st.scope) ? 'part' : st.scope ?? 'full',
     total: st.questions.length, // the exam's size, even when it was finished early
     startedAt: st.startedAt,
     finishedAt,

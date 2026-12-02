@@ -1510,6 +1510,8 @@ textarea.text-input { min-height: 84px; resize: vertical; }
 .perf .act-cell { width: 1%; padding-left: 4px; white-space: nowrap; text-align: right; }
 /* The progress note, and ticking several topics to practice together (the owner's requests, 2026-11-23). */
 .progress-note { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
+/* Practice what you don't know yet (the owner's request, 2026-12-02), under the progress line. */
+.gaps-start { margin: 12px 0 0; }
 /* The box's label reaches 12 px around it, a finger-sized target, without moving the row's text. */
 .pick-label { display: inline-flex; flex: none; padding: 12px; margin: -12px; cursor: pointer; }
 .pick-box { margin: 0; }

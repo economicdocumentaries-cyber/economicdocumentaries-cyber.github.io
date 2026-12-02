@@ -501,6 +501,22 @@ function knownShare(set, seenIds, missedIds) {
   return { facts: facts.length > 0, done, total, pct: total ? Math.floor((100 * done) / total) : 0 };
 }
 
+// The questions on the study guide's facts the student doesn't know yet, for "Practice what you don't know yet" on
+// the start page (the owner's request, 2026-12-02): of each fact not known yet (knownShare's rule), its questions not
+// last answered right, so the practice brings only what's left to learn. Empty for a set without facts.
+function gapQuestions(set, seenIds, missedIds) {
+  const right = id => seenIds.has(id) && !missedIds.has(id);
+  const shown = new Set(set.questions.map(q => q.id));
+  const wanted = new Set();
+  const facts = set.facts && typeof set.facts === 'object' && !Array.isArray(set.facts) ? Object.values(set.facts) : [];
+  for (const list of facts) {
+    const ids = Array.isArray(list) ? list.filter(id => shown.has(id)) : [];
+    if (!ids.length || ids.filter(right).length >= Math.min(2, ids.length)) continue;
+    for (const id of ids) if (!right(id)) wanted.add(id);
+  }
+  return set.questions.filter(q => wanted.has(q.id)).map(q => q.id);
+}
+
 // Practicing several topics together (the owner's request, 2026-11-23), on the start page's and the results page's
 // topic lists: a box on each topic's row, and a button that starts a practice of the ticked topics once two or more
 // are ticked (the usual practice size, split evenly among them: evenTopics). Nothing starts ticked.
@@ -547,6 +563,7 @@ function setRow(set) {
   const missed = (last?.missed ?? []).filter(id => known.has(id));
   const lastScope = last?.scope === 'missed' ? `, ${plural(last.count, 'missed question')}`
     : last?.scope === 'saved' ? `, ${plural(last.count, 'saved question')}`
+    : last?.scope === 'gaps' ? `, ${plural(last.count, 'question')} on what you didn't know yet`
     : last?.scope === 'part' ? `, ${plural(last.count, 'question')}` : '';
   // Phones (SPEC 11.8): the description, and the size of the whole set, open under More details.
   const desc = set.description ? h('p.set-desc', set.description) : null;
@@ -664,8 +681,11 @@ async function setupView(root, { args, isCurrent }) {
   // Starts an exam with these settings, from a click. A timed one shows the
   // instruction box first, with Begin, so the timer never starts by surprise.
   // mode: the mode the settings came from, for the usage stats.
-  function go(settings, mode) {
-    const start = () => begin(set, settings, () => trackStart(set, settings, mode, modeCount[mode], topics.length, types.length));
+  function go(settings, mode, scope = null, onStart = null) {
+    const start = () => begin(set, settings, () => {
+      trackStart(set, settings, mode, modeCount[mode], topics.length, types.length);
+      onStart?.();
+    }, scope);
     const n = size(settings);
     if (!timeLimitMs(set, n, settings)) return start();
     modal({
@@ -891,6 +911,15 @@ async function setupView(root, { args, isCurrent }) {
   const missedIds = lastMissed(set);
   const seenCount = set.questions.filter(q => seenIds.has(q.id)).length;
   const known = knownShare(set, seenIds, missedIds);
+  // Practice what you don't know yet (the owner's request, 2026-12-02): for a set with the study guide's facts, a
+  // practice of the usual size made only of questions on facts the student doesn't know yet (gapQuestions), once
+  // they've started; the blueprint and facts first still pick among them (chooseQuestions with "only").
+  const gaps = known.facts ? gapQuestions(set, seenIds, missedIds) : [];
+  const gapsBtn = gaps.length ? h('button.btn.btn-accent.gaps-start', {
+    type: 'button',
+    onclick: () => go({ ...modeSettings('practice'), only: gaps }, 'practice', 'gaps',
+      () => track('practice-gaps', { set: set.id, class: set.course ?? 'other', questions: gaps.length })),
+  }, icon('bulb'), "Practice what you don't know yet") : null;
   const progressBox = seenCount ? h('div.set-progress',
     h('p.progress-line', h('b', `${known.pct}% ${known.facts ? 'of the study guide known' : 'of the questions answered right'}`),
       ` · ${known.done} of ${plural(known.total, known.facts ? 'fact' : 'question')}, ${known.total - known.done} to go`),
@@ -900,7 +929,8 @@ async function setupView(root, { args, isCurrent }) {
     }, h('span.progress-fill', { style: `width: ${known.pct}%` })),
     h('p.progress-note', known.facts
       ? 'A fact counts once you\'ve answered 2 of its questions right (its only question, if it has one). A question you missed the last time doesn\'t count.'
-      : 'A question counts once your last answer to it was right.')) : null;
+      : 'A question counts once your last answer to it was right.'),
+    gapsBtn) : null;
 
   // Practice by topic, weakest first (the owner's choice, 2026-11-13): each topic with how the student did on its
   // questions the last time they saw them, the weakest at the top, then the topics not tried yet. Each row's Practice
@@ -968,6 +998,7 @@ async function resultsView(root, { isCurrent }) {
   const early = r.reason === 'early';
   const scope = r.scope === 'missed' ? ' · Missed questions only'
     : r.scope === 'saved' ? ' · Saved questions only'
+    : r.scope === 'gaps' ? " · What you didn't know yet"
     : early ? ` · Finished early: ${r.items.length} of ${r.total} answered`
     : r.scope === 'part' && set ? ` · ${r.items.length} of ${set.questions.length} questions` : '';
   const byType = groupBy(r.items, i => i.type)
