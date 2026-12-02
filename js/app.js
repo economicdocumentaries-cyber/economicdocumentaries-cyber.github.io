@@ -941,8 +941,9 @@ async function setupView(root, { args, isCurrent }) {
     return { t, total: qs.length, seen, right: seen - qs.filter(q => missedIds.has(q.id)).length };
   }).sort((a, b) => (a.seen ? a.right / a.seen : 2) - (b.seen ? b.right / b.seen : 2) || b.seen - a.seen || a.t.localeCompare(b.t));
   const picker = topicPicker(chosen => go({ ...modeSettings('practice'), topics: chosen, evenTopics: true }, 'practice'));
-  const topicBox = topicRows.length ? h('section.topic-practice', { 'aria-labelledby': 'topic-practice-title' },
-    h('h2.section-title#topic-practice-title', 'Practice by topic'),
+  // Folded until the student opens it (the owner's request, 2026-12-02: the NU1110 Final's 21 topics all at once were
+  // too much), like Change settings above it: a row with the number of topics, and the list under it when opened.
+  const topicBody = h('div.topic-body#topic-body', { hidden: true },
     h('p.topic-note', seenCount ? 'Your weakest topics come first, by your latest answer to each question.' : 'Practice just the questions on one topic, or tick a few to practice them together.'),
     h('ul.topic-list', topicRows.map(r => h('li.topic-row',
       picker.box(r.t),
@@ -952,7 +953,19 @@ async function setupView(root, { args, isCurrent }) {
         r.seen ? h('span.topic-track', { 'aria-hidden': 'true' }, h('span.topic-fill', { style: `width: ${Math.round((100 * r.right) / r.seen)}%` })) : null),
       h('button.btn.btn-small', { type: 'button', 'aria-label': `Practice ${r.t}`, onclick: () => go({ ...modeSettings('practice'), topics: [r.t] }, 'practice') },
         'Practice')))),
-    picker.bar) : null;
+    picker.bar);
+  const topicToggle = h('button.settings-open.topic-toggle', { type: 'button', 'aria-expanded': 'false', 'aria-controls': 'topic-body' },
+    h('span.mode-icon', icon('chart')),
+    h('span.settings-text', h('b', 'Practice by topic'), h('span', `${plural(topicRows.length, 'topic')}: practice one, or tick a few together`)),
+    icon('chevron'));
+  topicToggle.addEventListener('click', () => {
+    const open = topicBody.hidden;
+    topicBody.hidden = !open;
+    topicToggle.setAttribute('aria-expanded', String(open));
+  });
+  const topicBox = topicRows.length ? h('section.topic-practice', { 'aria-labelledby': 'topic-practice-title' },
+    h('h2.topic-heading#topic-practice-title', topicToggle),
+    topicBody) : null;
 
   fill(main,
     h('p.crumb', h('a', { href: back }, '← ', course ? [h('span.crumb-code', `${course.code} `), course.name] : 'All question sets')),

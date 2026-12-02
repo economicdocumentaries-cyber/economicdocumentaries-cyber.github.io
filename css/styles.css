@@ -1495,6 +1495,14 @@ textarea.text-input { min-height: 84px; resize: vertical; }
 .progress-fill { display: block; height: 100%; border-radius: 4px; background: var(--accent); }
 .topic-practice { max-width: 760px; margin: 30px 0 0; }
 .topic-practice .section-title { margin: 0; }
+/* Practice by topic folds under a row like Change settings (the owner's request, 2026-12-02); the chevron points down,
+   and up once the list is open. */
+.topic-practice { margin-top: 0; }
+.topic-heading { margin: 0; font: inherit; }
+.topic-toggle { margin: 0 0 8px; }
+.topic-toggle > svg:last-child { transform: rotate(90deg); transition: transform .15s; }
+.topic-toggle[aria-expanded="true"] > svg:last-child { transform: rotate(-90deg); }
+.topic-body { margin: 6px 0 0; }
 .topic-note { margin: 4px 0 10px; font-size: 14px; color: var(--muted); }
 .topic-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .topic-row { display: flex; align-items: center; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--line); }
