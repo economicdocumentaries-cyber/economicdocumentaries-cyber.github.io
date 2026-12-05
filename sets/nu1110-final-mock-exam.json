@@ -1,14 +1,14 @@
 {
   "id": "nu1110-final-mock-exam",
   "title": "Final Mock Exam",
-  "description": "The whole course in one practice exam. Exam simulation follows the professor's blueprint: 80 questions across all 19 content areas, with 8 on sleep, 6 on self-care and stress, 4 on medication math (ice chips included), 4 on abbreviations, and no case studies; 40 on a phone. Practice follows the same blueprint and brings the study guide's facts you haven't met yet first.",
+  "description": "The whole course in one practice exam. Exam simulation follows the professor's blueprint: 80 questions across all 19 content areas, with 6 on sleep, 6 on self-care and stress, 4 on medication math (ice chips included), 4 on abbreviations, and no case studies; 40 on a phone. Practice follows the same blueprint and brings the study guide's facts you haven't met yet first.",
   "course": "NU1110",
   "exam": "Final Exam",
-  "timeMinutes": 981,
+  "timeMinutes": 969,
   "defaultCount": 80,
-  "topicWeights": {"Professionalism": 43, "Health, wellness, and illness": 43, "Health promotion": 43, "Culture, diversity, and aging": 43, "Caring, patient-centered care, and advocacy": 43, "Safety and communication": 65, "Medication math": 39, "Ice chips": 13, "Abbreviations": 52, "Nursing process": 65, "Clinical decision making": 43, "Health care systems": 43, "Evidence-based practice": 43, "Informatics and documentation": 43, "Quality improvement": 43, "Health policy": 43, "Ethical and legal": 43, "Leadership, teamwork, and collaboration": 65, "Teaching and learning": 43, "Sleep": 104, "Self-care and stress management": 78},
+  "topicWeights": {"Professionalism": 45, "Health, wellness, and illness": 45, "Health promotion": 45, "Culture, diversity, and aging": 45, "Caring, patient-centered care, and advocacy": 45, "Safety and communication": 65, "Medication math": 39, "Ice chips": 13, "Abbreviations": 52, "Nursing process": 65, "Clinical decision making": 45, "Health care systems": 45, "Evidence-based practice": 45, "Informatics and documentation": 45, "Quality improvement": 45, "Health policy": 45, "Ethical and legal": 45, "Leadership, teamwork, and collaboration": 65, "Teaching and learning": 45, "Sleep": 78, "Self-care and stress management": 78},
   "earlyTopics": ["Ice chips"],
-  "facts": {"PR01": ["fe-001", "fe-002", "fe-008", "fe-015", "fe-173"], "PR02": ["fe-001", "fe-002", "fe-009", "fe-010", "fe-012"], "PR03": ["fe-001", "fe-002", "fe-005", "fe-006", "fe-014"], "PR04": ["fe-001", "fe-002", "fe-003", "fe-013", "fe-016", "eb-46", "fe-156", "fe-157", "fe-158"], "PR05": ["fe-001", "fe-002", "fe-004", "fe-011", "eb-45", "eb-46", "el-09"], "PR06": ["fe-001", "fe-002", "fe-007", "eb-27", "eb-30", "el-90"], "HW01": ["fe-017", "fe-018", "fe-019", "hcs-02", "hcs-04", "hcs-06", "ch3-01", "fe-176"], "HW02": ["fe-017", "fe-018", "fe-028", "hcs-01", "hcs-03", "m3-01", "ch3-01", "fe-176"], "HW03": ["fe-017", "fe-018", "fe-027", "fe-176"], "HW04": ["fe-020", "fe-021", "fe-022", "fe-090", "fe-168", "fe-176"], "HW05": ["fe-023", "fe-024", "fe-176"], "HW06": ["fe-023", "fe-026", "fe-176"], "HW07": ["fe-023", "fe-025", "fe-176"], "HP01": ["fe-029", "fe-040", "fe-170"], "HP02": ["fe-029", "fe-030", "hcs-09", "fe-170", "fe-171"], "HP03": ["fe-029", "hcs-09", "fe-170", "fe-171"], "HP04": ["fe-029", "fe-030", "fe-170"], "HP05": ["fe-031", "fe-032", "fe-039", "fe-170"], "HP06": ["fe-032", "fe-039", "fe-170"], "HP07": ["fe-033", "fe-034", "fe-037", "fe-038", "fe-170"], "HP08": ["fe-033", "fe-034", "fe-035", "fe-038", "fe-170"], "HP09": ["fe-033", "fe-034", "fe-038", "fe-170"], "HP10": ["fe-033", "fe-034", "fe-036", "fe-038", "fe-170"], "HP11": ["fe-033", "fe-034", "fe-038", "fe-170"], "CD01": ["fe-043", "fe-042", "fe-163"], "CD02": ["fe-044", "hcs-16", "fe-163"], "CD03": ["fe-045", "hcs-28", "hcs-29", "hcs-32", "m3-09", "m3-10", "ch3-02", "fe-163"], "CD04": ["fe-041", "fe-048", "fe-163"], "CD05": ["fe-041", "fe-163"], "CD06": ["fe-041", "fe-163"], "CD07": ["fe-042", "hcs-30", "fe-163"], "CD08": ["fe-041", "fe-050", "fe-163"], "CD09": ["fe-042", "fe-043", "fe-163"], "CD10": ["fe-042", "fe-049", "fe-163"], "CD11": ["fe-046", "fe-047", "inf-24", "hcs-31", "fe-163", "fe-173"], "CA01": ["fe-057", "fe-058", "fe-060", "fe-049", "eb-01", "eb-02", "fe-173", "fe-174"], "CA02": ["fe-052", "fe-053", "fe-173", "fe-181"], "CA03": ["fe-051", "fe-052", "fe-054", "fe-059", "fe-173", "fe-181"], "CA04": ["fe-055", "fe-056", "hcs-22", "m3-15", "fe-173", "fe-181"], "SC01": ["fe-075", "fe-076", "fe-077", "fe-164"], "SC02": ["fe-075", "fe-077", "fe-164"], "SC03": ["fe-064", "fe-066", "fe-079", "fe-164", "fe-175"], "SC04": ["fe-064", "fe-065", "fe-164"], "SC05": ["fe-064", "fe-067", "fe-164"], "SC06": ["fe-068", "fe-070", "m3-41", "lt-39", "lt-98", "fe-164"], "SC07": ["fe-069", "fe-164"], "SC08": ["fe-073", "fe-074", "fe-164", "fe-168"], "SC09": ["fe-061", "fe-062"], "SC10": ["fe-061", "fe-062", "fe-063"], "SC11": ["fe-061", "fe-078"], "SC12": ["fe-061", "fe-078"], "SC13": ["fe-061", "fe-171"], "SC14": ["fe-071", "fe-072", "fe-080", "fe-164"], "MD01": ["fe-162", "acl-35", "acl-65", "ch3-27", "mx4-24", "mx4-25", "mx4-26", "mx4-28", "mx4-30", "mx4-31", "mx4-69", "mx4-81", "mx4-82", "mx4-83", "mx4-86", "mx4-88", "mx4-89", "fe-166", "fe-184"], "MD02": ["fe-162", "fe-160", "acl-14", "acl-15", "acl-17", "acl-18", "acl-21", "acl-22", "acl-23", "acl-26", "acl-61", "acl-62", "acl-64", "mx4-13", "mx4-14", "mx4-15", "mx4-16", "mx4-71", "fe-166", "acl-44", "fe-184"], "MD03": ["fe-159", "fe-160", "acl-44", "acl-72", "acl-73", "acl-75", "m3-94", "m3-97", "fe-166", "fe-183"], "MD04": ["acl-36", "acl-37", "acl-38", "acl-39", "acl-40", "acl-41", "acl-42", "acl-43", "acl-44", "acl-45", "fe-166", "fe-183"], "MD05": ["mx4-32", "mx4-33", "mx4-34", "mx4-35", "mx4-36", "mx4-37", "mx4-38", "mx4-39", "mx4-40", "mx4-41", "mx4-91", "mx4-92", "mx4-93", "mx4-94", "mx4-95", "mx4-96", "mx4-97", "mx4-98", "mx4-99", "mx4-100", "mx4-84", "mx4-87", "fe-166"], "MD06": ["mx4-10", "mx4-11", "mx4-12", "mx4-62", "mx4-63", "mx4-64", "mx4-65", "mx4-66", "mx4-103", "fe-159", "fe-160", "inf-29", "fe-166"], "AB01": ["fe-161", "acl-51", "acl-52", "acl-53", "acl-54", "acl-60", "m3-83", "m3-84", "m3-85", "m3-86", "m3-87", "ch3-26", "inf-28", "m3-99", "ch3-30", "fe-166", "fe-179"], "AB02": ["acl-02", "mx4-01", "mx4-42", "mx4-43", "mx4-45", "mx4-57", "mx4-58", "mx4-59", "mx4-06", "mx4-101", "fe-179"], "AB03": ["acl-03", "acl-56", "acl-11", "mx4-03", "mx4-04", "mx4-54", "mx4-55", "mx4-101", "fe-179"], "AB04": ["acl-04", "acl-08", "acl-09", "acl-55", "acl-57", "acl-58", "mx4-07", "mx4-44", "mx4-09", "mx4-51", "mx4-61", "mx4-101", "fe-179"], "AB05": ["acl-01", "acl-05", "acl-06", "acl-07", "acl-59", "mx4-02", "mx4-05", "mx4-08", "mx4-46", "mx4-47", "mx4-48", "mx4-49", "mx4-50", "mx4-52", "mx4-53", "mx4-56", "mx4-60", "mx4-101", "fe-179"], "NP01": ["fe-081", "fe-082", "fe-094", "fe-096", "fe-177"], "NP02": ["fe-081", "fe-082", "fe-092", "fe-093", "fe-096", "fe-177"], "NP03": ["fe-081", "fe-082", "fe-096", "fe-097", "fe-177"], "NP04": ["fe-081", "fe-082", "fe-096", "fe-177"], "NP05": ["fe-081", "fe-082", "fe-091", "fe-095", "fe-096", "fe-177"], "NP06": ["fe-083", "fe-084", "fe-085", "fe-177"], "NP07": ["fe-083", "fe-084", "fe-085", "fe-177"], "NP08": ["fe-090", "fe-091", "fe-097", "fe-086", "fe-177"], "NP09": ["fe-086", "fe-089", "fe-177"], "NP10": ["fe-086", "fe-087", "fe-088", "fe-098", "fe-177"], "NP11": ["fe-086", "fe-087", "fe-088", "fe-098", "fe-177"], "CJ01": ["fe-099", "fe-100", "fe-101", "fe-102", "fe-110", "fe-168"], "CJ02": ["fe-103", "fe-104", "fe-105", "fe-111", "fe-168"], "CJ03": ["fe-020", "fe-021", "fe-090", "fe-168"], "CJ04": ["fe-107", "fe-112", "fe-168"], "CJ05": ["fe-108", "fe-073", "fe-074", "fe-168"], "CJ06": ["fe-106", "fe-109", "fe-168"], "HS01": ["fe-141", "hcs-23", "hcs-25", "m3-07", "ch3-03", "fe-169"], "HS02": ["fe-141", "hcs-23", "hcs-24", "hcs-36", "hcs-37", "m3-06", "fe-169"], "HS03": ["fe-141", "hcs-23", "ch3-03", "fe-169"], "HS04": ["fe-142", "hcs-21", "m3-05", "hcs-17", "fe-169", "fe-182"], "HS05": ["fe-142", "hcs-21", "fe-169", "fe-182"], "HS06": ["fe-139", "fe-140", "fe-169"], "HS07": ["fe-139", "fe-140", "fe-169"], "EB01": ["fe-144", "ebp-03", "ebp-07", "ebp-08", "ebp-11", "m3-26", "ch3-10", "fe-165", "fe-149"], "EB02": ["fe-144", "ebp-04", "ebp-14", "ebp-16", "ebp-17", "m3-29", "m3-30", "fe-165"], "EB03": ["fe-144", "ebp-31", "ebp-32", "ebp-35", "ebp-36", "ebp-37", "ebp-44", "ebp-51", "ebp-52", "m3-17", "m3-18", "m3-27", "ch3-06", "fe-165"], "EB04": ["fe-144", "ebp-30", "ebp-33", "ch3-09", "fe-165"], "EB05": ["fe-143", "ebp-56", "m3-25", "fe-165"], "EB06": ["fe-143", "ebp-43", "fe-165"], "EB07": ["fe-143", "ebp-13", "ebp-05", "ch3-08", "fe-165"], "EB08": ["fe-143", "fe-165"], "EB09": ["ebp-38", "ebp-39", "ebp-55", "m3-16", "m3-28", "ch3-07", "fe-165"], "ID01": ["fe-147", "fe-146", "inf-09", "inf-16", "inf-25", "inf-26", "inf-30", "inf-31", "inf-37", "inf-38", "inf-45", "m3-35", "m3-36", "ch3-14", "fe-172"], "ID02": ["inf-27", "fe-172"], "ID03": ["inf-32", "inf-68", "inf-70", "m3-39", "fe-172"], "ID04": ["inf-32", "inf-66", "inf-67", "inf-69", "m3-40", "ch3-13", "fe-172"], "ID05": ["inf-32", "fe-145", "fe-172"], "ID06": ["inf-32", "fe-146", "fe-172"], "ID07": ["inf-32", "inf-33", "m3-38", "fe-172"], "ID08": ["inf-03", "inf-08", "fe-148", "fe-172"], "ID09": ["inf-06", "inf-10", "fe-148", "fe-172"], "QI01": ["fe-149", "qi-53", "fe-188"], "QI02": ["fe-149", "ch3-16", "fe-188"], "QI03": ["fe-149", "qi-27", "qi-51", "ch3-17"], "QI04": ["fe-149", "qi-40", "m3-60", "m3-47"], "QI05": ["fe-149", "qi-39", "qi-52", "qi-54", "m3-61"], "QI06": ["fe-149", "qi-43", "qi-44", "qi-55", "m3-59", "qi-61", "ch3-20"], "PO01": ["fe-150", "fe-151", "hp-17", "hp-64", "fe-171"], "PO02": ["fe-152", "hp-21", "hp-26", "m3-68", "fe-171", "fe-186"], "PO03": ["fe-152", "hp-05", "hp-27", "fe-171", "fe-186"], "PO04": ["fe-153", "hp-08", "hp-09", "hp-10", "hp-11", "hp-12", "hp-29", "m3-62", "m3-63", "m3-64", "fe-171"], "EL01": ["el-10", "el-11", "el-73", "el-74", "el-75", "el-76", "el-77", "el-119", "el-121", "el-122", "el-123", "el-124", "el-125", "el-126", "el-129", "el-130", "fe-167"], "EL02": ["el-127", "el-02", "el-07", "el-08", "el-21", "el-67", "el-71", "eb-25", "eb-26", "fe-167"], "EL03": ["el-127", "el-64", "el-109", "eb-09", "eb-10", "fe-167"], "EL04": ["el-127", "el-63", "el-06", "eb-17", "eb-18", "fe-167"], "EL05": ["el-127", "el-65", "el-05", "el-117", "eb-07", "eb-08", "fe-015", "fe-167", "fe-173"], "EL06": ["el-127", "el-03", "eb-37", "eb-38", "fe-167"], "EL07": ["el-127", "el-66", "el-04", "el-72", "fe-167"], "EL08": ["el-25", "el-27", "el-87", "el-88", "el-89", "el-90", "el-115", "eb-27", "eb-28", "eb-29", "eb-30", "fe-007", "fe-167"], "EL09": ["fe-154", "el-18", "el-22", "el-81", "el-84", "eb-04", "fe-167"], "EL10": ["fe-154", "fe-155", "el-20", "fe-167"], "EL11": ["fe-154", "el-17", "el-19", "el-82", "fe-167"], "LT01": ["lt-94", "lt-120", "fe-174", "fe-187"], "LT02": ["lt-93", "lt-35", "lt-120", "lt-100", "fe-174", "fe-187"], "LT03": ["fe-156", "fe-003", "fe-016"], "LT04": ["fe-156", "fe-013", "fe-016"], "LT05": ["fe-156", "fe-001"], "LT06": ["fe-156", "fe-158", "fe-001"], "LT07": ["fe-156", "fe-157", "eb-46"], "LT08": ["lt-37", "lt-60", "lt-114", "lt-97", "fe-060", "fe-174"], "LT09": ["lt-15", "lt-17", "lt-79", "lt-20", "lt-118"], "LT10": ["lt-72", "lt-11", "lt-13", "lt-78", "lt-118"], "LT11": ["lt-07", "lt-118"], "LT12": ["lt-10", "lt-74", "lt-118"], "LT13": ["lt-16", "lt-79", "lt-115", "lt-21", "lt-118"], "LT14": ["lt-08", "lt-75", "lt-78", "lt-118"], "LT15": ["lt-61", "lt-77", "lt-118"], "LT16": ["lt-01", "lt-02", "lt-04", "lt-29", "lt-70", "lt-117", "fe-174"], "LT17": ["lt-105", "lt-106", "lt-57", "lt-107", "lt-102", "lt-48", "lt-56", "lt-38", "lt-40", "lt-41", "lt-43", "lt-44", "lt-46", "lt-47", "lt-99", "lt-112", "fe-174"], "TL01": ["tl-26", "tl-73", "tl-75", "tl-27", "tl-28", "tl-111", "tl-117", "inf-23", "m3-77", "m3-78", "ch3-25", "lt-42", "fe-175", "fe-185"], "TL02": ["tl-30", "tl-31", "tl-32", "tl-69", "tl-74", "tl-70", "tl-06", "tl-71", "tl-62", "tl-112", "tl-117", "fe-175"], "TL03": ["tl-61", "tl-66", "tl-71", "tl-01", "tl-117", "fe-175"], "TL04": ["tl-01", "tl-05", "tl-64", "tl-68", "tl-02", "tl-117", "fe-175"], "TL05": ["tl-63", "tl-03", "tl-09", "tl-67", "tl-04", "tl-62", "tl-112", "tl-113", "tl-117", "fe-175"], "TL06": ["tl-48", "tl-105", "tl-50", "fe-175", "fe-185"], "SL01": ["fe-133", "sl-01", "sl-04", "fe-180"], "SL02": ["fe-133", "fe-134", "fe-180"], "SL03": ["fe-133", "sl-06", "fe-136", "fe-180"], "SL04": ["fe-136", "sl-07", "sl-46", "fe-180"], "SL05": ["fe-136", "sl-12", "fe-180"], "SL06": ["fe-136", "sl-08", "sl-06", "fe-180"], "SL07": ["fe-136", "sl-09", "sl-10", "sl-13", "sl-11", "fe-180"], "SL08": ["fe-135", "sl-05", "sl-17", "sl-19", "sl-21", "sl-31", "sl-32", "sl-33", "sl-34", "sl-35", "sl-36", "sl-49", "fe-180"], "SL09": ["fe-135", "sl-04", "sl-14", "sl-15", "sl-18", "sl-29", "sl-30", "fe-180"], "SL10": ["fe-138", "sl-02", "sl-03", "sl-45", "sl-04", "fe-180"], "SL11": ["fe-137", "sl-37", "sl-38", "sl-40", "sl-41", "fe-180"], "SL12": ["fe-137", "sl-39", "sl-48", "fe-180"], "ST01": ["fe-117", "fe-178"], "ST02": ["fe-117", "fe-178"], "ST03": ["fe-113", "fe-114", "fe-131"], "ST04": ["fe-113", "fe-114"], "ST05": ["fe-113", "fe-114", "fe-130"], "ST06": ["fe-113", "fe-114", "fe-116"], "ST07": ["fe-113", "fe-114"], "ST08": ["fe-113", "fe-114", "fe-115"], "ST09": ["fe-127", "fe-128", "fe-178"], "ST10": ["fe-124", "fe-125", "fe-126", "fe-128", "fe-178"], "ST11": ["fe-122", "fe-123", "fe-178"], "ST12": ["fe-121", "fe-129", "fe-122", "fe-178"], "ST13": ["fe-118", "fe-119", "fe-178"], "ST14": ["fe-118", "fe-120", "fe-132", "fe-178"]},
+  "facts": {"PR01": ["fe-001", "fe-002", "fe-008", "fe-015", "fe-173"], "PR02": ["fe-001", "fe-002", "fe-009", "fe-010", "fe-012"], "PR03": ["fe-001", "fe-002", "fe-005", "fe-006", "fe-014"], "PR04": ["fe-001", "fe-002", "fe-003", "fe-013", "fe-016", "eb-46", "fe-156", "fe-157", "fe-158"], "PR05": ["fe-001", "fe-002", "fe-004", "fe-011", "eb-45", "eb-46", "el-09"], "PR06": ["fe-001", "fe-002", "fe-007", "eb-27", "eb-30", "el-90"], "HW01": ["fe-017", "fe-018", "fe-019", "hcs-02", "hcs-04", "hcs-06", "ch3-01", "fe-176"], "HW02": ["fe-017", "fe-018", "fe-028", "hcs-01", "hcs-03", "m3-01", "ch3-01", "fe-176"], "HW03": ["fe-017", "fe-018", "fe-027", "fe-176"], "HW04": ["fe-020", "fe-021", "fe-022", "fe-090", "fe-168", "fe-176"], "HW05": ["fe-023", "fe-024", "fe-176"], "HW06": ["fe-023", "fe-026", "fe-176"], "HW07": ["fe-023", "fe-025", "fe-176"], "HP01": ["fe-029", "fe-040", "fe-170"], "HP02": ["fe-029", "fe-030", "hcs-09", "fe-170", "fe-171"], "HP03": ["fe-029", "hcs-09", "fe-170", "fe-171"], "HP04": ["fe-029", "fe-030", "fe-170"], "HP05": ["fe-031", "fe-032", "fe-039", "fe-170"], "HP06": ["fe-032", "fe-039", "fe-170"], "HP07": ["fe-033", "fe-034", "fe-037", "fe-038", "fe-170"], "HP08": ["fe-033", "fe-034", "fe-035", "fe-038", "fe-170"], "HP09": ["fe-033", "fe-034", "fe-038", "fe-170"], "HP10": ["fe-033", "fe-034", "fe-036", "fe-038", "fe-170"], "HP11": ["fe-033", "fe-034", "fe-038", "fe-170"], "CD01": ["fe-043", "fe-042", "fe-163"], "CD02": ["fe-044", "hcs-16", "fe-163"], "CD03": ["fe-045", "hcs-28", "hcs-29", "hcs-32", "m3-09", "m3-10", "ch3-02", "fe-163"], "CD04": ["fe-041", "fe-048", "fe-163"], "CD05": ["fe-041", "fe-163"], "CD06": ["fe-041", "fe-163"], "CD07": ["fe-042", "hcs-30", "fe-163"], "CD08": ["fe-041", "fe-050", "fe-163"], "CD09": ["fe-042", "fe-043", "fe-163"], "CD10": ["fe-042", "fe-049", "fe-163"], "CD11": ["fe-046", "fe-047", "inf-24", "hcs-31", "fe-163", "fe-173"], "CA01": ["fe-057", "fe-058", "fe-060", "fe-049", "eb-01", "eb-02", "fe-173", "fe-174"], "CA02": ["fe-052", "fe-053", "fe-173", "fe-181"], "CA03": ["fe-051", "fe-052", "fe-054", "fe-059", "fe-173", "fe-181"], "CA04": ["fe-055", "fe-056", "hcs-22", "m3-15", "fe-173", "fe-181"], "SC01": ["fe-075", "fe-076", "fe-077", "fe-164"], "SC02": ["fe-075", "fe-077", "fe-164"], "SC03": ["fe-064", "fe-066", "fe-079", "fe-164", "fe-175"], "SC04": ["fe-064", "fe-065", "fe-164"], "SC05": ["fe-064", "fe-067", "fe-164"], "SC06": ["fe-068", "fe-070", "m3-41", "lt-39", "lt-98", "fe-164"], "SC07": ["fe-069", "fe-164"], "SC08": ["fe-073", "fe-074", "fe-164", "fe-168"], "SC09": ["fe-061", "fe-062"], "SC10": ["fe-061", "fe-062", "fe-063"], "SC11": ["fe-061", "fe-078"], "SC12": ["fe-061", "fe-078"], "SC13": ["fe-061", "fe-171"], "SC14": ["fe-071", "fe-072", "fe-080", "fe-164"], "MD01": ["fe-162", "acl-35", "acl-65", "ch3-27", "mx4-24", "mx4-25", "mx4-26", "mx4-28", "mx4-30", "mx4-31", "mx4-69", "mx4-81", "mx4-82", "mx4-83", "mx4-86", "mx4-88", "mx4-89", "fe-166", "fe-184"], "MD02": ["fe-162", "fe-160", "acl-14", "acl-15", "acl-17", "acl-18", "acl-21", "acl-22", "acl-23", "acl-26", "acl-61", "acl-62", "acl-64", "mx4-13", "mx4-14", "mx4-15", "mx4-16", "mx4-71", "fe-166", "acl-44", "fe-184"], "MD03": ["fe-159", "fe-160", "acl-44", "acl-72", "acl-73", "acl-75", "m3-94", "m3-97", "fe-166", "fe-183"], "MD04": ["acl-36", "acl-37", "acl-38", "acl-39", "acl-40", "acl-41", "acl-42", "acl-43", "acl-44", "acl-45", "fe-166", "fe-183"], "MD05": ["mx4-32", "mx4-33", "mx4-34", "mx4-35", "mx4-36", "mx4-37", "mx4-38", "mx4-39", "mx4-40", "mx4-41", "mx4-91", "mx4-92", "mx4-93", "mx4-94", "mx4-95", "mx4-96", "mx4-97", "mx4-98", "mx4-99", "mx4-100", "mx4-84", "mx4-87", "fe-166"], "MD06": ["mx4-10", "mx4-11", "mx4-12", "mx4-62", "mx4-63", "mx4-64", "mx4-65", "mx4-66", "mx4-103", "fe-159", "fe-160", "inf-29", "fe-166"], "AB01": ["fe-161", "acl-53", "acl-54", "m3-83", "m3-84", "fe-166"], "AB02": ["acl-02", "mx4-01", "mx4-42", "mx4-43", "mx4-45", "mx4-57", "mx4-58", "mx4-59", "mx4-06", "mx4-101", "fe-179", "fe-190"], "AB03": ["acl-03", "acl-56", "mx4-03", "mx4-04", "mx4-54", "mx4-55", "mx4-101", "fe-179", "fe-190"], "AB04": ["acl-08", "acl-09", "acl-55", "acl-57", "acl-58", "mx4-07", "mx4-44", "mx4-09", "mx4-51", "mx4-61", "mx4-101", "fe-179"], "AB05": ["acl-01", "acl-05", "acl-06", "acl-07", "acl-59", "mx4-02", "mx4-05", "mx4-08", "mx4-46", "mx4-47", "mx4-48", "mx4-49", "mx4-50", "mx4-52", "mx4-53", "mx4-56", "mx4-60", "mx4-101", "fe-179", "fe-189"], "NP01": ["fe-081", "fe-082", "fe-094", "fe-096", "fe-177"], "NP02": ["fe-081", "fe-082", "fe-092", "fe-093", "fe-096", "fe-177"], "NP03": ["fe-081", "fe-082", "fe-096", "fe-097", "fe-177"], "NP04": ["fe-081", "fe-082", "fe-096", "fe-177"], "NP05": ["fe-081", "fe-082", "fe-091", "fe-095", "fe-096", "fe-177"], "NP06": ["fe-083", "fe-084", "fe-085", "fe-177"], "NP07": ["fe-083", "fe-084", "fe-085", "fe-177"], "NP08": ["fe-090", "fe-091", "fe-097", "fe-086", "fe-177"], "NP09": ["fe-086", "fe-089", "fe-177"], "NP10": ["fe-086", "fe-087", "fe-088", "fe-098", "fe-177"], "NP11": ["fe-086", "fe-087", "fe-088", "fe-098", "fe-177"], "CJ01": ["fe-099", "fe-100", "fe-101", "fe-102", "fe-110", "fe-168"], "CJ02": ["fe-103", "fe-104", "fe-105", "fe-111", "fe-168"], "CJ03": ["fe-020", "fe-021", "fe-090", "fe-168"], "CJ04": ["fe-107", "fe-112", "fe-168"], "CJ05": ["fe-108", "fe-073", "fe-074", "fe-168"], "CJ06": ["fe-106", "fe-109", "fe-168"], "HS01": ["fe-141", "hcs-23", "hcs-25", "m3-07", "ch3-03", "fe-169"], "HS02": ["fe-141", "hcs-23", "hcs-24", "hcs-36", "hcs-37", "m3-06", "fe-169"], "HS03": ["fe-141", "hcs-23", "ch3-03", "fe-169"], "HS04": ["fe-142", "hcs-21", "m3-05", "hcs-17", "fe-169", "fe-182"], "HS05": ["fe-142", "hcs-21", "fe-169", "fe-182"], "HS06": ["fe-139", "fe-140", "fe-169"], "HS07": ["fe-139", "fe-140", "fe-169"], "EB01": ["fe-144", "ebp-03", "ebp-07", "ebp-08", "ebp-11", "m3-26", "ch3-10", "fe-165", "fe-149"], "EB02": ["fe-144", "ebp-04", "ebp-14", "ebp-16", "ebp-17", "m3-29", "m3-30", "fe-165"], "EB03": ["fe-144", "ebp-31", "ebp-32", "ebp-35", "ebp-36", "ebp-37", "ebp-44", "ebp-51", "ebp-52", "m3-17", "m3-18", "m3-27", "ch3-06", "fe-165"], "EB04": ["fe-144", "ebp-30", "ebp-33", "ch3-09", "fe-165"], "EB05": ["fe-143", "ebp-56", "m3-25", "fe-165"], "EB06": ["fe-143", "ebp-43", "fe-165"], "EB07": ["fe-143", "ebp-13", "ebp-05", "ch3-08", "fe-165"], "EB08": ["fe-143", "fe-165"], "EB09": ["ebp-38", "ebp-39", "ebp-55", "m3-16", "m3-28", "ch3-07", "fe-165"], "ID01": ["fe-147", "fe-146", "inf-09", "inf-16", "inf-25", "inf-26", "inf-30", "inf-31", "inf-37", "inf-38", "inf-45", "m3-35", "m3-36", "ch3-14", "fe-172"], "ID02": ["inf-27", "fe-172"], "ID03": ["inf-32", "inf-68", "inf-70", "m3-39", "fe-172"], "ID04": ["inf-32", "inf-66", "inf-67", "inf-69", "m3-40", "ch3-13", "fe-172"], "ID05": ["inf-32", "fe-145", "fe-172"], "ID06": ["inf-32", "fe-146", "fe-172"], "ID07": ["inf-32", "inf-33", "m3-38", "fe-172"], "ID08": ["inf-03", "inf-08", "fe-148", "fe-172"], "ID09": ["inf-06", "inf-10", "fe-148", "fe-172"], "QI01": ["fe-149", "qi-53", "fe-188"], "QI02": ["fe-149", "ch3-16", "fe-188"], "QI03": ["fe-149", "qi-27", "qi-51", "ch3-17"], "QI04": ["fe-149", "qi-40", "m3-60", "m3-47"], "QI05": ["fe-149", "qi-39", "qi-52", "qi-54", "m3-61"], "QI06": ["fe-149", "qi-43", "qi-44", "qi-55", "m3-59", "qi-61", "ch3-20"], "PO01": ["fe-150", "fe-151", "hp-17", "hp-64", "fe-171"], "PO02": ["fe-152", "hp-21", "hp-26", "m3-68", "fe-171", "fe-186"], "PO03": ["fe-152", "hp-05", "hp-27", "fe-171", "fe-186"], "PO04": ["fe-153", "hp-08", "hp-09", "hp-10", "hp-11", "hp-12", "hp-29", "m3-62", "m3-63", "m3-64", "fe-171"], "EL01": ["el-10", "el-11", "el-73", "el-74", "el-75", "el-76", "el-77", "el-119", "el-121", "el-122", "el-123", "el-124", "el-125", "el-126", "el-129", "el-130", "fe-167"], "EL02": ["el-127", "el-02", "el-07", "el-08", "el-21", "el-67", "el-71", "eb-25", "eb-26", "fe-167"], "EL03": ["el-127", "el-64", "el-109", "eb-09", "eb-10", "fe-167"], "EL04": ["el-127", "el-63", "el-06", "eb-17", "eb-18", "fe-167"], "EL05": ["el-127", "el-65", "el-05", "el-117", "eb-07", "eb-08", "fe-015", "fe-167", "fe-173"], "EL06": ["el-127", "el-03", "eb-37", "eb-38", "fe-167"], "EL07": ["el-127", "el-66", "el-04", "el-72", "fe-167"], "EL08": ["el-25", "el-27", "el-87", "el-88", "el-89", "el-90", "el-115", "eb-27", "eb-28", "eb-29", "eb-30", "fe-007", "fe-167"], "EL09": ["fe-154", "el-18", "el-22", "el-81", "el-84", "eb-04", "fe-167"], "EL10": ["fe-154", "fe-155", "el-20", "fe-167"], "EL11": ["fe-154", "el-17", "el-19", "el-82", "fe-167"], "LT01": ["lt-94", "lt-120", "fe-174", "fe-187"], "LT02": ["lt-93", "lt-35", "lt-120", "lt-100", "fe-174", "fe-187"], "LT03": ["fe-156", "fe-003", "fe-016"], "LT04": ["fe-156", "fe-013", "fe-016"], "LT05": ["fe-156", "fe-001"], "LT06": ["fe-156", "fe-158", "fe-001"], "LT07": ["fe-156", "fe-157", "eb-46"], "LT08": ["lt-37", "lt-60", "lt-114", "lt-97", "fe-060", "fe-174"], "LT09": ["lt-15", "lt-17", "lt-79", "lt-20", "lt-118"], "LT10": ["lt-72", "lt-11", "lt-13", "lt-78", "lt-118"], "LT11": ["lt-07", "lt-118"], "LT12": ["lt-10", "lt-74", "lt-118"], "LT13": ["lt-16", "lt-79", "lt-115", "lt-21", "lt-118"], "LT14": ["lt-08", "lt-75", "lt-78", "lt-118"], "LT15": ["lt-61", "lt-77", "lt-118"], "LT16": ["lt-01", "lt-02", "lt-04", "lt-29", "lt-70", "lt-117", "fe-174"], "LT17": ["lt-105", "lt-106", "lt-57", "lt-107", "lt-102", "lt-48", "lt-56", "lt-38", "lt-40", "lt-41", "lt-43", "lt-44", "lt-46", "lt-47", "lt-99", "lt-112", "fe-174"], "TL01": ["tl-26", "tl-73", "tl-75", "tl-27", "tl-28", "tl-111", "tl-117", "inf-23", "m3-77", "m3-78", "ch3-25", "lt-42", "fe-175", "fe-185"], "TL02": ["tl-30", "tl-31", "tl-32", "tl-69", "tl-74", "tl-70", "tl-06", "tl-71", "tl-62", "tl-112", "tl-117", "fe-175"], "TL03": ["tl-61", "tl-66", "tl-71", "tl-01", "tl-117", "fe-175"], "TL04": ["tl-01", "tl-05", "tl-64", "tl-68", "tl-02", "tl-117", "fe-175"], "TL05": ["tl-63", "tl-03", "tl-09", "tl-67", "tl-04", "tl-62", "tl-112", "tl-113", "tl-117", "fe-175"], "TL06": ["tl-48", "tl-105", "tl-50", "fe-175", "fe-185"], "SL01": ["fe-133", "sl-01", "sl-04", "fe-180"], "SL02": ["fe-133", "fe-134", "fe-180"], "SL03": ["fe-133", "sl-06", "fe-136", "fe-180"], "SL04": ["fe-136", "sl-07", "sl-46", "fe-180"], "SL05": ["fe-136", "sl-12", "fe-180"], "SL06": ["fe-136", "sl-08", "sl-06", "fe-180"], "SL07": ["fe-136", "sl-09", "sl-10", "sl-13", "sl-11", "fe-180"], "SL08": ["fe-135", "sl-05", "sl-17", "sl-19", "sl-21", "sl-31", "sl-32", "sl-33", "sl-34", "sl-35", "sl-36", "sl-49", "fe-180"], "SL09": ["fe-135", "sl-04", "sl-14", "sl-15", "sl-18", "sl-29", "sl-30", "fe-180"], "SL10": ["fe-138", "sl-02", "sl-03", "sl-45", "sl-04", "fe-180"], "SL11": ["fe-137", "sl-37", "sl-38", "sl-40", "sl-41", "fe-180"], "SL12": ["fe-137", "sl-39", "sl-48", "fe-180"], "ST01": ["fe-117", "fe-178"], "ST02": ["fe-117", "fe-178"], "ST03": ["fe-113", "fe-114", "fe-131"], "ST04": ["fe-113", "fe-114"], "ST05": ["fe-113", "fe-114", "fe-130"], "ST06": ["fe-113", "fe-114", "fe-116"], "ST07": ["fe-113", "fe-114"], "ST08": ["fe-113", "fe-114", "fe-115"], "ST09": ["fe-127", "fe-178"], "ST11": ["fe-122", "fe-123", "fe-178"], "ST12": ["fe-121", "fe-129", "fe-122", "fe-178"], "ST13": ["fe-118", "fe-119", "fe-178"], "ST14": ["fe-118", "fe-120", "fe-132", "fe-178"]},
   "questions": [
     {
       "id": "fe-001",
@@ -964,9 +964,9 @@
       "stem": "A nurse is checking a nursing student's medication math worksheet. For each of the student's answers, click to specify whether it is correct or incorrect.",
       "rowHeader": "Student's answer",
       "columns": ["Correct", "Incorrect"],
-      "rows": ["A client drank 1 cup of juice: recorded as 240 mL", "0.5 g converted to 50 mg", "Prescribed 250 mg; the bottle has 125 mg per 5 mL: gives 10 mL", "A dose of half a milliliter written as .5 mL", "A client ate 8 oz of ice chips: recorded as 240 mL", "Read the label's strength, 500 mg per tablet, to plan 1 g as 2 tablets", "“Insulin 10 units” written out, instead of “10 U”"],
-      "answer": [0, 1, 0, 1, 1, 0, 0],
-      "rationale": "<p><b>Correct:</b> 1 cup = 240 mL; 250 mg ÷ 125 mg × 5 mL = 10 mL (D/H × Q); reading the label's strength (500 mg per tablet) and converting 1 g = 1,000 mg for 2 tablets; and writing out “units,” since “U” is on the Do Not Use list (it's misread as 0 or 4).</p><p><b>Incorrect:</b> 0.5 g is <b>500</b> mg (×1,000); half a milliliter needs a leading zero, <b>0.5</b> mL, so the decimal point isn't missed; and ice chips count as <b>half</b> their volume: 8 oz = 240 mL, recorded as <b>120</b> mL.</p><p>The ice chip answer has the right conversion (8 oz = 240 mL), but intake counts ice chips at half, since they melt to about half their volume.</p><p><b>Takeaway:</b> 1 oz = 30 mL, 1 cup = 240 mL, 1 g = 1,000 mg, D/H × Q, ice chips at half, leading zeros yes, trailing zeros no, and write out “units.”</p>"
+      "rows": ["A client drank 1 cup of juice: recorded as 240 mL", "0.5 g converted to 50 mg", "Prescribed 250 mg; the bottle has 125 mg per 5 mL: gives 10 mL", "A dose of half a milliliter written as .5 mL", "A client ate 8 oz of ice chips: recorded as 240 mL", "Read the label's strength, 500 mg per tablet, to plan 1 g as 2 tablets"],
+      "answer": [0, 1, 0, 1, 1, 0],
+      "rationale": "<p><b>Correct:</b> 1 cup = 240 mL; 250 mg ÷ 125 mg × 5 mL = 10 mL (D/H × Q); and reading the label's strength (500 mg per tablet) and converting 1 g = 1,000 mg for 2 tablets.</p><p><b>Incorrect:</b> 0.5 g is 500 mg (×1,000); half a milliliter needs a leading zero, 0.5 mL, so the decimal point isn't missed; and ice chips count as half their volume: 8 oz = 240 mL, recorded as 120 mL.</p><p>The ice chip answer has the right conversion (8 oz = 240 mL), but intake counts ice chips at half, since they melt to about half their volume.</p><p><b>Takeaway:</b> 1 oz = 30 mL, 1 cup = 240 mL, 1 g = 1,000 mg, D/H × Q, ice chips at half, and leading zeros yes, trailing zeros no.</p>"
     },
     {
       "id": "fe-183",
@@ -1008,9 +1008,33 @@
       "stem": "A nurse is checking how a nursing student read the abbreviations in a client's orders. For each of the student's readings, click to specify whether it is correct or incorrect.",
       "rowHeader": "Student's reading",
       "columns": ["Correct", "Incorrect"],
-      "rows": ["“Metoprolol 25 mg PO BID”: twice a day, by mouth", "“Famotidine 20 mg PO hs”: before meals", "“Timolol 1 drop OS”: the left eye", "“Insulin 10 U”: to be clarified, since “U” is on the Do Not Use list", "“Cephalexin 500 mg PO q6h”: every 6 hours, 4 times a day", "“NPO after midnight”: nothing by mouth after midnight", "“Morphine 2 mg IV q4h PRN pain”: every 4 hours on a set schedule", "“Up ad lib”: may get up and move around as desired"],
-      "answer": [0, 1, 0, 0, 0, 0, 1, 0],
-      "rationale": "<p><b>Correct:</b> BID is twice a day and PO is by mouth; OS is the left eye (OD is the right eye, OU both, and these are error-prone, so many facilities ask that they be written out); “U” must be clarified, since it's on The Joint Commission's Do Not Use list because it's misread as 0 or 4, so abbreviations are regulated to prevent errors; q6h is every 6 hours, which is 4 times a day; NPO is nothing by mouth; and ad lib is as desired.</p><p><b>Incorrect:</b> hs means at bedtime (and is error-prone); before meals is ac. PRN means as needed, so morphine q4h PRN may be given no more often than every 4 hours, only when the client needs it, not on a set schedule.</p><p>q4h alone would be a set schedule, but PRN changes it: as needed, no more often than every 4 hours.</p><p><b>Takeaway:</b> How often (BID, q6h), when (ac, hs, PRN), routes and sites (PO, OS), and orders (NPO, ad lib); and banned abbreviations like “U” are clarified, because misread abbreviations cause errors.</p>"
+      "rows": ["“Metoprolol 25 mg PO BID”: twice a day, by mouth", "“Famotidine 20 mg PO hs”: before meals", "“Timolol 1 drop OS”: the left eye", "“Cephalexin 500 mg PO q6h”: every 6 hours, 4 times a day", "“NPO after midnight”: nothing by mouth after midnight", "“Morphine 2 mg IV q4h PRN pain”: every 4 hours on a set schedule", "“Up ad lib”: may get up and move around as desired"],
+      "answer": [0, 1, 0, 0, 0, 1, 0],
+      "rationale": "<p><b>Correct:</b> BID is twice a day and PO is by mouth; OS is the left eye (OD is the right eye, and OU both eyes); q6h is every 6 hours, which is 4 times a day; NPO is nothing by mouth; and ad lib is as desired.</p><p><b>Incorrect:</b> hs means at bedtime (hour of sleep); before meals is ac. PRN means as needed, so morphine q4h PRN may be given no more often than every 4 hours, only when the client needs it, not on a set schedule.</p><p>q4h alone would be a set schedule, but PRN changes it: as needed, no more often than every 4 hours.</p><p><b>Takeaway:</b> How often (BID, q6h), when (ac, hs, PRN), routes and sites (PO, OS), and orders (NPO, ad lib), all from the class's abbreviation list.</p>"
+    },
+    {
+      "id": "fe-189",
+      "type": "matrix",
+      "topic": "Abbreviations",
+      "level": 2,
+      "stem": "A nurse is checking a nursing student's notes on abbreviations from a client's record. For each note, click to specify whether it is correct or incorrect.",
+      "rowHeader": "Student's note",
+      "columns": ["Correct", "Incorrect"],
+      "rows": ["“CVA” in the history: a stroke", "“PD” in the history: pulmonary disease", "“PCN” on the allergy band: an allergy to penicillin", "“UTI” in the history: an infection of the urinary tract", "“APA” on the medication record: aspirin", "“DOB” on the identification band: date of birth", "“NKA” on admission: no known drug allergies, food allergies not asked"],
+      "answer": [0, 1, 0, 0, 1, 0, 1],
+      "rationale": "<p><b>Correct:</b> CVA is a stroke (cerebrovascular accident); PCN is penicillin, so the client is allergic to it; UTI is a urinary tract infection; and DOB is the date of birth, one of the two client identifiers.</p><p><b>Incorrect:</b> PD on the class list is Parkinson's disease, not pulmonary disease. APA is acetaminophen; aspirin is ASA. And NKA means no known allergies of any kind, drug or food; NKDA is the one limited to drugs.</p><p>NKA and NKDA differ by one letter, but a client with NKDA may still have a food allergy, while NKA rules out every kind.</p><p><b>Takeaway:</b> CVA stroke, PD Parkinson's disease, UTI urinary tract infection, PCN penicillin, APA acetaminophen (ASA is aspirin), DOB date of birth, NKA no known allergies, NKDA no known drug allergies.</p>"
+    },
+    {
+      "id": "fe-190",
+      "type": "matrix",
+      "topic": "Abbreviations",
+      "level": 2,
+      "stem": "A nurse is checking how a nursing student read a client's orders. For each reading, click to specify whether it is correct or incorrect.",
+      "rowHeader": "Student's reading",
+      "columns": ["Correct", "Incorrect"],
+      "rows": ["“Vital signs q15min”: every 15 minutes", "“Sucralfate 1 g PO ā meals”: after meals", "“Furosemide 40 mg PO qam”: every morning", "“Metformin 500 mg PO c̄ breakfast”: with breakfast", "“Atorvastatin 20 mg PO qpm”: every morning", "“Simethicone 80 mg PO p̄ meals”: after meals", "“Docusate 100 mg PO PM”: in the morning", "“Neuro checks q1h”: every hour"],
+      "answer": [0, 1, 0, 0, 1, 0, 1, 0],
+      "rationale": "<p><b>Correct:</b> q15min is every 15 minutes and q1h every hour (q is every, min is minute, h is hour); qam is every morning; c̄ is with, so metformin is taken with breakfast; and p̄ is after, so simethicone is taken after meals.</p><p><b>Incorrect:</b> ā is before, so sucralfate is given before meals. qpm is every evening, so atorvastatin is given in the evening, not the morning. And PM is evening, so docusate PM is an evening dose.</p><p>ā and p̄ look alike: the a stands for before (ante) and the p for after (post), the same as in ac and pc.</p><p><b>Takeaway:</b> q every, h hour, min minute; am morning and pm evening (qam, qpm); ā before, p̄ after, c̄ with.</p>"
     },
     {
       "id": "fe-081",
@@ -1924,36 +1948,6 @@
       "rationale": "<p><b>Better sleep</b>, <b>lower blood pressure</b>, <b>improved mood and self-esteem</b>, and <b>stronger immune function</b> are all benefits of regular exercise.</p><p><b>A higher resting heart rate</b> is wrong: regular exercise lowers the resting heart rate as the heart gets stronger.</p><p><b>More muscle tension</b> is wrong: exercise releases muscle tension, which is part of how it relieves stress.</p><p>The heart rate does rise during exercise, but at rest, a fit heart beats more slowly.</p><p><b>Takeaway:</b> Regular exercise improves sleep, blood pressure, mood, self-esteem, and immunity, and lowers the resting heart rate.</p>"
     },
     {
-      "id": "fe-124",
-      "type": "mc",
-      "topic": "Self-care and stress management",
-      "level": 3,
-      "stem": "A client who lost his job and his marriage this year tells the nurse, “Everyone would be better off without me.” Which of the following responses should the nurse give first?",
-      "options": ["“Are you thinking about killing yourself?”", "“Things will get better. You have so much to live for.”", "“Why would you say something like that?”", "“Let's talk about the good things in your life.”"],
-      "answer": 0,
-      "rationale": "<p><b>“Are you thinking about killing yourself?”</b> is correct: the client's words are a warning sign. The nurse asks directly about suicidal thoughts, which doesn't plant the idea and is the first step in assessing the risk.</p><p><b>“Things will get better”</b> is false reassurance that dismisses the client's feelings and skips the assessment.</p><p><b>“Why would you say that?”</b> can sound judging and puts the client on the defensive.</p><p><b>Talking about the good things</b> changes the subject and leaves the risk unassessed.</p><p>Many nurses worry that asking directly is too blunt, but it opens the conversation and gives the nurse what's needed to keep the client safe.</p><p><b>Takeaway:</b> When a client hints at suicide, ask directly about suicidal thoughts, then assess for a plan and means.</p>"
-    },
-    {
-      "id": "fe-125",
-      "type": "mc",
-      "topic": "Self-care and stress management",
-      "level": 3,
-      "stem": "A client in the emergency department tells the nurse he plans to overdose on pills he has been saving at home. Which of the following actions should the nurse take first?",
-      "options": ["Ask the client to sign a contract promising not to harm himself", "Call his family and ask them to remove the pills from his home", "Stay with the client and keep him under continuous observation", "Give the client the phone number for the suicide crisis line"],
-      "answer": 2,
-      "rationale": "<p><b>Staying with the client under continuous observation</b> is correct: a client with a plan and the means is at high risk. Safety comes first, so the client isn't left alone; then the nurse notifies the provider and follows the facility's suicide precautions.</p><p><b>A no-harm contract</b> doesn't keep a client safe and can't replace observation.</p><p><b>Having the family remove the pills</b> matters before he goes home, but the danger right now is to the client in the department.</p><p><b>The crisis line number</b> is a resource for later, not protection for a high-risk client now.</p><p>Removing the means is an important step, but the client's safety in the next minutes comes first.</p><p><b>Takeaway:</b> A client with a suicide plan and means needs continuous observation first; contracts don't protect clients.</p>"
-    },
-    {
-      "id": "fe-126",
-      "type": "sata",
-      "topic": "Self-care and stress management",
-      "level": 2,
-      "stem": "A client on a medical unit is at high risk for suicide. Which of the following actions should the nurse include in the client's care?",
-      "options": ["Remove belts, cords, and sharp objects from the room", "Keep the client in sight at all times, as the observation order says", "Rely on the no-harm contract the client signed", "Ask the client directly about suicidal thoughts each shift", "Give the client a private room with the door closed for rest", "Tell the provider about any change in the client's mood or plan"],
-      "answer": [0, 1, 3, 5],
-      "rationale": "<p><b>Removing belts, cords, and sharp objects</b> takes away means of self-harm.</p><p><b>Keeping the client in sight</b> follows the observation order that keeps a high-risk client safe.</p><p><b>Asking directly each shift</b> reassesses the risk, which can change.</p><p><b>Telling the provider about changes</b> keeps the plan matched to the risk.</p><p><b>A no-harm contract</b> doesn't prevent suicide and can give false reassurance.</p><p><b>A private room with the door closed</b> puts the client out of sight, the opposite of what's needed.</p><p>A closed door may seem restful, but a client at high risk must stay where staff can see them.</p><p><b>Takeaway:</b> Suicide precautions: a safe room, observation, direct questions, and reporting changes, never a contract alone.</p>"
-    },
-    {
       "id": "fe-127",
       "type": "mc",
       "topic": "Self-care and stress management",
@@ -1962,16 +1956,6 @@
       "options": ["Give the client written information about coping with stress", "Encourage the client to describe the crash in detail", "Teach the client a slow deep-breathing exercise", "Assess the client's orientation and level of consciousness"],
       "answer": 3,
       "rationale": "<p><b>Assessing orientation and level of consciousness</b> is correct: confusion after a crash may come from stress, but it could come from a head injury or another physical cause. A mental status assessment comes before any teaching or coping work.</p><p><b>Written information</b> won't help a confused client, and it skips the assessment.</p><p><b>Describing the crash in detail</b> may add to the distress and skips the assessment.</p><p><b>Deep breathing</b> can help with stress, but only after the nurse knows what's causing the confusion.</p><p>Deep breathing is a good stress technique, but confusion needs to be assessed first, since it could mean a head injury.</p><p><b>Takeaway:</b> When a stressed client is confused, assess mental status first: orientation, level of consciousness, mood, and thinking.</p>"
-    },
-    {
-      "id": "fe-128",
-      "type": "mc",
-      "topic": "Self-care and stress management",
-      "level": 3,
-      "stem": "A nurse is completing a mental status assessment for a client who is going through a painful divorce. Which of the following findings should the nurse follow up on first?",
-      "options": ["She has had trouble sleeping this week", "She has been giving away her belongings", "She is tearful when she talks about the divorce", "She is oriented, and her speech is slow"],
-      "answer": 1,
-      "rationale": "<p><b>Giving away her belongings</b> is correct: it's a warning sign that a person may be planning suicide, so the nurse asks directly about suicidal thoughts and plans, and acts on the answer.</p><p><b>Trouble sleeping</b> is a common effect of stress; it's worth addressing, but it isn't an immediate danger.</p><p><b>Tears about the divorce</b> are an expected emotional response to a loss.</p><p><b>Slow speech while oriented</b> can come with sadness or fatigue and needs monitoring, not immediate action.</p><p>Poor sleep and tears are real concerns, but giving away belongings points to a possible plan for suicide.</p><p><b>Takeaway:</b> Warning signs of suicide, like giving away belongings, talking about being a burden, or saying goodbye, need immediate, direct follow-up.</p>"
     },
     {
       "id": "fe-129",
@@ -2021,9 +2005,9 @@
       "stem": "A nurse is checking a nursing student's study notes on stress. For each note, click to specify whether it is accurate or inaccurate.",
       "rowHeader": "Student's note",
       "columns": ["Accurate", "Inaccurate"],
-      "rows": ["A broken leg is a physiological source of stress.", "Losing a job is a physiological source of stress.", "A racing heart before an exam is a short-term effect of stress.", "Frequent infections can be a long-term effect of stress.", "Regular exercise lowers stress and improves sleep.", "Deep breathing and muscle relaxation are stress reduction techniques.", "Asking a client directly about suicide can put the idea in the client's head.", "A mental status check includes orientation, mood, and thinking."],
-      "answer": [0, 1, 0, 0, 0, 0, 1, 0],
-      "rationale": "<p><b>Accurate:</b> a broken leg acts on the body (physiological stressor); a racing heart before an exam is the short-term stress response; frequent infections can follow long-term stress, which weakens immunity; exercise lowers stress and improves sleep; deep breathing and muscle relaxation reduce stress; and a mental status check covers orientation, mood, and thinking.</p><p><b>Inaccurate:</b> losing a job is a psychological stressor, acting on emotions and life circumstances; and asking directly about suicide doesn't plant the idea: it's how the nurse assesses the risk and opens the conversation.</p><p>Asking directly can feel risky, but avoiding the question leaves a client at risk unassessed.</p><p><b>Takeaway:</b> Stressors are physiological or psychological; stress acts fast and wears down over time; exercise and relaxation help; assess mental status and ask directly about suicide.</p>"
+      "rows": ["A broken leg is a physiological source of stress.", "Losing a job is a physiological source of stress.", "A racing heart before an exam is a short-term effect of stress.", "Frequent infections can be a long-term effect of stress.", "Rapid, shallow breathing is a stress reduction technique.", "Regular exercise lowers stress and improves sleep.", "Deep breathing and muscle relaxation are stress reduction techniques.", "A mental status check includes orientation, mood, and thinking."],
+      "answer": [0, 1, 0, 0, 1, 0, 0, 0],
+      "rationale": "<p><b>Accurate:</b> a broken leg acts on the body (physiological stressor); a racing heart before an exam is the short-term stress response; frequent infections can follow long-term stress, which weakens immunity; exercise lowers stress and improves sleep; deep breathing and muscle relaxation reduce stress; and a mental status check covers orientation, mood, and thinking.</p><p><b>Inaccurate:</b> losing a job is a psychological stressor: it acts on emotions and life circumstances, not directly on the body. And rapid, shallow breathing is part of the stress response; the relaxation technique is slow, deep abdominal breathing.</p><p>Losing a job can bring on body symptoms like poor sleep, but the stressor itself is psychological.</p><p><b>Takeaway:</b> Stressors are physiological or psychological; stress acts fast and wears down over time; exercise and relaxation help; and a mental status check covers orientation, mood, and thinking.</p>"
     },
     {
       "id": "m3-01",
@@ -2366,36 +2350,6 @@
       "rationale": "<p>A <b>missing leading zero</b> (.125 mg) is on the list of dose designations not to use: the decimal point can be missed, and .125 mg read as <b>125 mg</b>, a 1,000-fold digoxin overdose. The nurse writes <b>0.125 mg</b>.</p><p><b>1,000 mcg</b> isn't the right answer: mcg is easy to confuse with mg, but <b>mcg</b> is the safe abbreviation; the µg symbol is the one not to use. <b>25 mg PO</b> and <b>4 mg IV PRN</b> are standard.</p><p><b>Takeaway:</b> Always a zero before a decimal point (0.125 mg), so the decimal point can't be missed.</p>"
     },
     {
-      "id": "m3-85",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "level": 2,
-      "stem": "A nurse is reviewing four entries documented on a labor and delivery unit. Which entry contains an abbreviation that needs correction?",
-      "options": ["0700: FHR 142 with moderate variability; contractions 3 minutes apart.", "0745: Deep tendon reflexes brisk and equal; respirations 18/min.", "0800: Started MgSO4 4 g IV over 20 minutes, as prescribed.", "0830: Gave acetaminophen 650 mg PO for a headache rated 4/10."],
-      "answer": 2,
-      "rationale": "<p><b>MgSO4</b> is on the list of abbreviations not to use: it's easily confused with <b>MSO4</b> (morphine sulfate), and both drugs are used on this kind of unit. The nurse writes <b>magnesium sulfate</b>.</p><p><b>FHR</b> isn't the right answer, even if it's unfamiliar: it's the standard abbreviation for fetal heart rate, and <b>PO</b> and <b>/min</b> are standard too. The other entries are the checks a client on magnesium sulfate needs: reflexes, respirations, and the fetal heart rate.</p><p><b>Takeaway:</b> Write out magnesium sulfate and morphine sulfate; MgSO4, MSO4, and MS are on the do-not-use list.</p>"
-    },
-    {
-      "id": "m3-86",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "level": 1,
-      "stem": "A nurse is reviewing four entries documented on a medical unit. Which entry contains an abbreviation that needs correction?",
-      "options": ["0800: Gave furosemide 20 mg PO QOD, as prescribed; weight 82 kg.", "0900: Up in a chair for 30 minutes; did ROM exercises.", "1130: Blood glucose ac lunch 142 mg/dL; no insulin due.", "1300: Gave docusate 100 mg PO; up ad lib in the hall."],
-      "answer": 0,
-      "rationale": "<p><b>QOD</b> (every other day) is on the list of abbreviations not to use: it can be read as QD (daily) or QID (four times a day). The nurse writes <b>every other day</b>.</p><p><b>ac</b> isn't the right answer: lowercase abbreviations look informal, but ac (before meals) is standard, as are <b>ROM</b> (range of motion) and <b>ad lib</b> (as desired).</p><p><b>Takeaway:</b> Write “daily” and “every other day”; QD and QOD are on the do-not-use list.</p>"
-    },
-    {
-      "id": "m3-87",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "level": 2,
-      "stem": "A nurse is reviewing four entries documented during the shift. Which entry contains an abbreviation that needs correction?",
-      "options": ["0730: Blood glucose 212 mg/dL; provider notified at 0735.", "0745: Gave enoxaparin 30 mg subcut; site clean and dry.", "1130: Gave insulin lispro 4 U subcut before lunch, per sliding scale.", "1200: Ate 75% of lunch; walked 100 ft in the hall with a walker."],
-      "answer": 2,
-      "rationale": "<p><b>U</b> for units is on the list of abbreviations not to use: a U can be misread as a 0 or a 4, so 4 U can be read as 40 units, a tenfold insulin overdose. The nurse writes <b>4 units</b>.</p><p><b>Enoxaparin 30 mg subcut</b> isn't the right answer: SC and SQ are on the list, but <b>subcut</b> is the safe way to write it. <b>mg/dL</b> and <b>ft</b> are standard.</p><p><b>Takeaway:</b> Write out “units” for insulin and heparin; U and IU are on the do-not-use list.</p>"
-    },
-    {
       "id": "m3-94",
       "type": "mc",
       "topic": "Medication math",
@@ -2416,16 +2370,6 @@
       "options": ["{=round(dose / 2, 1)} mL", "{=round(dose * 2, 2)} mL", "{=round(2 / dose, 1)} mL", "{=round(dose / 2, 2)} mL"],
       "answer": 3,
       "rationale": "<p>{dose} mg ÷ 2 mg/mL = {=dose / 2} mL. A volume under 1 mL rounds to the nearest <b>hundredth</b>, with a zero before the decimal point: <b>{=round(dose / 2, 2)} mL</b>, drawn up in a 1-mL syringe.</p><p><b>{=round(dose / 2, 1)} mL</b> isn't the right answer: it rounds to the nearest tenth, the rule for volumes over 1 mL. <b>{=round(dose * 2, 2)} mL</b> multiplies instead of dividing, and <b>{=round(2 / dose, 1)} mL</b> divides the wrong way (have ÷ want).</p><p><b>Takeaway:</b> Under 1 mL: round to hundredths, keep the leading zero, and use a 1-mL syringe. Over 1 mL: round to tenths.</p>"
-    },
-    {
-      "id": "m3-99",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "level": 3,
-      "stem": "A prescription reads: “Metoprolol tartrate 25 mg PO QD; hold for HR less than 60.” The client's heart rate is 72/min. Which action should the nurse take?",
-      "options": ["Give the dose, since the heart rate is above 60/min", "Give it once a day, and write “daily” on the MAR", "Hold the dose until the pharmacist reviews the prescription", "Clarify the frequency with the prescriber before giving it"],
-      "answer": 3,
-      "rationale": "<p><b>QD</b> is on the list of abbreviations not to use (it can be read as QID, four times a day), so the prescription's frequency is unclear, and metoprolol tartrate is usually given twice a day, another reason to ask. The nurse <b>clarifies it with the prescriber</b> before giving the dose.</p><p><b>Giving the dose because the heart rate is above 60</b> isn't the right answer: the hold parameter is met, but the frequency is still unclear. A nurse can't rewrite a prescription, as by writing <b>“daily”</b> on the MAR, and the <b>pharmacist's</b> review doesn't replace the prescriber's answer.</p><p><b>Takeaway:</b> A prescription with a do-not-use abbreviation is clarified with the prescriber before it's carried out.</p>"
     },
     {
       "id": "ch3-01",
@@ -2568,16 +2512,6 @@
       "rationale": "<p>Clients who can't explain their medications or warning signs weren't taught in a way they could use. <b>Teach-back</b> (“Tell me in your own words how you'll take this”) shows what the client understood, and <b>plain-language instructions at about a 6th-grade reading level</b> make the material usable. Both are what health literacy policy calls for.</p><p><b>“Do you have any questions?”</b> isn't the right answer: a client who doesn't understand often has no questions, and a yes or no proves nothing. <b>A signed form</b> proves the client signed, not that they understood. <b>More printed material</b>, like full drug guides, is harder to use for a client with low health literacy.</p><p><b>Takeaway:</b> To know a client understood, have them teach it back, in plain language. A yes, a signature, or more paper proves nothing.</p>"
     },
     {
-      "id": "ch3-26",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "level": 2,
-      "stem": "A nurse is reviewing four entries documented during the shift. Which entry contains an abbreviation that needs correction?",
-      "options": ["0800: Gave insulin glargine 20 units subcut.", "0900: Gave furosemide 20 mg IV; voided 400 mL at 1000.", "1000: Gave vitamin D 1,000 IU PO with breakfast.", "1100: Gave enoxaparin 40 mg subcut in the abdomen."],
-      "answer": 2,
-      "rationale": "<p><b>IU</b> (international units) is on The Joint Commission's Do-Not-Use list: it can be misread as IV or as 10. The entry should say “1,000 international units.”</p><p>The other entries are correct. <b>“Units”</b> is written out, <b>subcut</b> is the accepted way to write subcutaneous (SC, SQ, and sub q are the error-prone ones), and <b>mL</b> is right (cc is the one to avoid). “Subcut” isn't the right answer: some subcutaneous abbreviations are risky, but “subcut” is the safe form.</p><p><b>Takeaway:</b> Do not use U, IU, QD, QOD, MS, MSO4, MgSO4, trailing zeros, or a missing leading zero. Write subcut, mL, and units.</p>"
-    },
-    {
       "id": "ch3-27",
       "type": "fill",
       "topic": "Medication math",
@@ -2588,16 +2522,6 @@
       "round": "to the nearest whole number",
       "strictZeros": true,
       "rationale": "<p>Total intake counts every fluid the client took in, by mouth and by IV. Change each item to mL, then add:</p><p><b>Milk:</b> 8 oz × 30 = 240 mL, and the client drank 3/4 of it: 240 × 3/4 = <b>180 mL</b>.<br><b>Eggs and toast:</b> solid food, <b>0 mL</b>.<br><b>Ice chips:</b> 1 cup = 240 mL of ice, which counts as half its volume: <b>120 mL</b>.<br><b>Water with medications:</b> <b>120 mL</b>.<br><b>IV piggyback:</b> <b>50 mL</b>.<br><b>Flushes:</b> 2 × 10 = <b>20 mL</b>.</p><p>Total: 180 + 120 + 120 + 50 + 20 = <b>490 mL</b>. The usual mistakes: counting the whole carton (550), counting the ice chips at full volume (610), or leaving out the IV fluids (420).</p><p><b>Takeaway:</b> Count what was actually consumed, ice chips at half their volume, no solid food, and IV fluids, piggybacks, and flushes in the total intake.</p>"
-    },
-    {
-      "id": "ch3-30",
-      "type": "sata",
-      "topic": "Abbreviations",
-      "level": 2,
-      "stem": "A nurse is reviewing a client's new medication orders. Which orders should the nurse clarify with the prescriber before carrying them out?",
-      "options": ["Morphine 2 mg IV q2h PRN", "Furosemide 40 mg PO daily", "Insulin lispro 4 U subcut AC", "Metoprolol tartrate 25 mg PO", "Potassium chloride 20 mEq PO BID", "Docusate sodium 100 PO at bedtime"],
-      "answer": [0, 2, 3, 5],
-      "rationale": "<p>A complete order has the <b>drug, the dose (number and unit), the route, and when to give it</b>, and a PRN order also says <b>why</b>. <b>Morphine 2 mg IV q2h PRN</b> doesn't say what it's for. <b>Insulin lispro 4 U</b> uses U, which can be misread as 0 or 4 (40 or 44 units). <b>Metoprolol tartrate 25 mg PO</b> doesn't say how often. <b>Docusate sodium 100 PO</b> has no unit for the dose. The nurse clarifies all four before giving them, and never fills in the missing piece.</p><p><b>Furosemide 40 mg PO daily</b> and <b>potassium chloride 20 mEq PO BID</b> each have a drug, a dose with its unit, a route, and a time.</p><p><b>Takeaway:</b> Check every order for the drug, the dose (number and unit), the route, and the time, plus the reason for a PRN, and for Do-Not-Use abbreviations. Clarify anything missing; never guess.</p>"
     },
     {
       "id": "hcs-01",
@@ -3118,15 +3042,6 @@
       "rationale": "<p>The record serves <b>communication</b> among the team, <b>legal documentation</b> (it can be entered as evidence in court), <b>education</b> (students and staff learn from real records of care), <b>reimbursement</b> (it shows payers what care was given), and <b>quality improvement and research</b>. It also supports care planning, accreditation reviews, and a historical record of care.</p><p><b>Comments about coworkers</b> don't belong in the record at all; concerns about a coworker's performance go to the manager.</p><p><b>Takeaway:</b> The record communicates, proves care, gets care paid for, and feeds quality and research, so it must be complete.</p>"
     },
     {
-      "id": "inf-28",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "stem": "A nurse is reviewing medication entries in a client's record. Which of the following entries uses an abbreviation that should not be used?",
-      "options": ["“Acetaminophen 650 mg PO given for headache.”", "“Heparin 5,000 units subcut given in the abdomen.”", "“Insulin 10 U subcut given before breakfast.”", "“Morphine sulfate 2 mg IV given for pain rated 7 of 10.”"],
-      "answer": 2,
-      "rationale": "<p><b>“Insulin 10 U”</b> is correct. “U” for units is on The Joint Commission's Do-Not-Use list, because it can be misread as a 0 or a 4, turning 10 units into 100 or 40. The word “units” must be written out. The ISMP keeps a longer list of error-prone abbreviations.</p><p><b>Acetaminophen 650 mg PO</b>, <b>heparin 5,000 units</b>, and <b>morphine sulfate</b> written out in full are all acceptable. “MS” or “MSO₄” would not be, since they can be confused with magnesium sulfate.</p><p><b>Takeaway:</b> Write out “units,” “daily,” and “morphine sulfate”; never use a trailing zero, and always use a leading zero.</p>"
-    },
-    {
       "id": "inf-29",
       "type": "dropdown",
       "topic": "Abbreviations",
@@ -3487,16 +3402,6 @@
       "rationale": "<p>Read each part: <b>PO</b> is by mouth, <b>q6h</b> is every 6 hours, <b>PRN</b> is as needed (here, for pain), and <b>c̄</b> (a c with a bar over it) means <b>with</b>. The client takes it with food when it's needed for pain, no more often than every 6 hours.</p><p><b>ā</b> means before, and a PRN medication isn't taken on a schedule whether or not there is pain. <b>PC</b> (after meals) and <b>HS</b> (at bedtime) aren't in this order. Nothing in the order says to start right away (<b>STAT</b>) or to take it without food.</p><p><b>Takeaway:</b> c̄ means with, ā means before, and p̄ means after; PRN means only when needed.</p>"
     },
     {
-      "id": "acl-04",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "level": 2,
-      "stem": "A nurse gave a client timolol eye drops in the left eye, as prescribed. Which entry documents the medication safely?",
-      "options": ["0900: Timolol 1 drop OS; eye clear, no redness.", "0900: Timolol 1 drop OU; no redness or tearing.", "0900: Timolol 1 drop in left eye; no redness.", "0900: Timolol 1 drop OD; client tolerated well."],
-      "answer": 2,
-      "rationale": "<p>Writing the eye out, <b>left eye</b>, is the safe way. <b>OD</b> (right eye), <b>OS</b> (left eye), and <b>OU</b> (both eyes) are on the list of error-prone abbreviations: they're easily mixed up with each other, and with AD, AS, and AU, the ears.</p><p><b>OS</b> isn't the right answer: it does mean the left eye, but the abbreviation itself is what the list says to avoid. <b>OD</b> would record the wrong eye, and <b>OU</b> both eyes.</p><p><b>Takeaway:</b> Write the eye out: right eye, left eye, both eyes. OD, OS, and OU are error-prone.</p>"
-    },
-    {
       "id": "acl-05",
       "type": "mc",
       "topic": "Abbreviations",
@@ -3541,16 +3446,6 @@
       "options": ["Instill the drops in the left eye, because that eye had surgery.", "Instill the drops in the right eye, as the order is written.", "Instill the drops in both eyes, so that the surgical eye is covered.", "Contact the provider to clarify which eye should receive the drops."],
       "answer": 3,
       "rationale": "<p><b>OD</b> means the <b>right eye</b>, but the surgery was on the <b>left eye</b> (OS). The order and the client's situation don't match, so the nurse <b>clarifies the order with the provider</b> before giving the drops. The eye abbreviations are easy to mix up, which is one reason many facilities ask that “right eye,” “left eye,” and “both eyes” be written out.</p><p>The nurse never changes an order on an assumption, so the nurse doesn't put the drops in the left eye or in both eyes (OU) without a new order. Giving them in the right eye as written could leave the eye that had surgery untreated.</p><p><b>Takeaway:</b> When an order doesn't fit the client, clarify it with the provider before acting.</p>"
-    },
-    {
-      "id": "acl-11",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "level": 3,
-      "stem": "A prescription reads: “Aluminum hydroxide suspension 30 mL PO pc and HS.” Which action should the nurse take?",
-      "options": ["Give 30 mL by mouth after each meal and at bedtime.", "Give 30 mL by mouth after each meal, half-strength.", "Ask the prescriber to clarify HS: bedtime or half-strength.", "Give 30 mL by mouth before each meal and at bedtime."],
-      "answer": 2,
-      "rationale": "<p><b>HS</b> can mean <b>half-strength</b> or <b>bedtime</b> (hour of sleep), which is why it's on the list of error-prone abbreviations. Because the order can be read two ways, the nurse <b>clarifies it with the prescriber</b> before giving it, and never guesses which one was meant.</p><p><b>After each meal and at bedtime</b> isn't the right answer: it's what HS usually means, but an unclear abbreviation is clarified, not assumed. <b>Half-strength</b> assumes the other meaning. <b>Before each meal</b> mixes up pc (after meals) with ac (before meals).</p><p><b>Takeaway:</b> HS can mean bedtime or half-strength, so clarify it. The safe way to write it is “at bedtime.”</p>"
     },
     {
       "id": "acl-14",
@@ -3742,24 +3637,6 @@
       "rationale": "<p>The label's expiration date is <b>08/2026</b>, and it is now November 2026, so the medication has <b>expired</b>. An expired drug may have lost strength or changed, so the nurse doesn't give it, sets the bottle aside as the facility's policy directs, and gets an unexpired supply from the pharmacy.</p><p>Labels routinely show both a <b>brand name</b> and a <b>generic name</b>, a <b>total amount</b> such as 100 capsules, and an <b>NDC number</b>; none of these is a problem. The dose itself matches the label: one 500 mg capsule.</p><p><b>Takeaway:</b> Before every dose, check the expiration date along with the drug, dose, and route.</p>"
     },
     {
-      "id": "acl-51",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "stem": "A nurse is reviewing four entries documented during the shift. Which of the following entries contains an incorrect abbreviation?",
-      "options": ["0730: Client NPO for a 1000 procedure.", "0800: Gave insulin lispro 6 U subcut.", "0815: BP 132/84, SpO2 97% on room air.", "0900: Client A&O; walked in the hall."],
-      "answer": 1,
-      "rationale": "<p><b>U</b> for units is on the list of abbreviations not to use: a handwritten or blurred U can look like a 0 or a 4, so 6 U can be read as 60 units, a 10-fold insulin overdose. The nurse writes out <b>units</b>: “6 units.”</p><p><b>NPO</b> (nothing by mouth), <b>BP</b> (blood pressure), <b>SpO2</b> (oxygen saturation), and <b>A&amp;O</b> (alert and oriented) are standard abbreviations, used correctly here.</p><p><b>Takeaway:</b> Write out “units”; a U can be misread as a 0 or a 4.</p>"
-    },
-    {
-      "id": "acl-52",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "stem": "A nurse is reviewing four entries documented during the shift. Which of the following entries contains an incorrect abbreviation?",
-      "options": ["0900: Gave lisinopril 10 mg PO QD as ordered.", "1000: Client reports a headache; BP 128/76.", "1100: Up ad lib; walked to the bathroom alone.", "1200: I&O recorded; oral intake 360 mL."],
-      "answer": 0,
-      "rationale": "<p><b>QD</b> (every day) is on the list of abbreviations not to use: it can be mistaken for QID (four times a day), and the period after a lowercase q can look like an i. The nurse writes <b>daily</b>.</p><p><b>BP</b> (blood pressure), <b>ad lib</b> (as much as desired), and <b>I&amp;O</b> (intake and output) are standard abbreviations, used correctly here.</p><p><b>Takeaway:</b> Write “daily” instead of QD, which can be read as QID.</p>"
-    },
-    {
       "id": "acl-53",
       "type": "mc",
       "topic": "Abbreviations",
@@ -3823,15 +3700,6 @@
       "rationale": "<p><b>NKDA</b> means <b>no known drug allergies</b>, but the same entry says the client gets <b>hives after taking penicillin</b>, which is a drug allergy. Recording NKDA could lead to the client being given penicillin. The allergy should be recorded: “Allergy: penicillin (hives).”</p><p><b>NPO</b> (nothing by mouth), <b>PO</b> (by mouth), and <b>I&amp;O</b> (intake and output) are used correctly in the other entries.</p><p><b>Takeaway:</b> NKDA means no known drug allergies; any reported drug reaction has to be recorded instead.</p>"
     },
     {
-      "id": "acl-60",
-      "type": "mc",
-      "topic": "Abbreviations",
-      "stem": "A nurse is reviewing four entries documented during the shift. Which of the following entries contains an incorrect abbreviation?",
-      "options": ["1200: Pain rated 7 out of 10; client A&O.", "1230: RR 16, SpO2 95% on room air.", "1245: Gave MS 2 mg IV for pain.", "1400: Pain now 3 out of 10; up ad lib."],
-      "answer": 2,
-      "rationale": "<p><b>MS</b> is on the list of abbreviations not to use: it can mean morphine sulfate or magnesium sulfate, two very different drugs. The nurse writes the drug's name in full: <b>morphine</b>.</p><p><b>A&amp;O</b> (alert and oriented), <b>RR</b>, <b>SpO2</b>, <b>IV</b>, and <b>ad lib</b> are used correctly in the other entries.</p><p><b>Takeaway:</b> Write drug names in full; MS can mean morphine or magnesium sulfate.</p>"
-    },
-    {
       "id": "acl-61",
       "type": "mc",
       "topic": "Medication math",
@@ -3866,6 +3734,24 @@
       "options": ["7 mL", "35 mL", "105 mL", "210 mL"],
       "answer": 3,
       "rationale": "<p>1 oz = 30 mL, so multiply by 30: 7 × 30 = <b>210 mL</b>.</p><p>7 mL leaves the ounces unconverted. 35 mL uses the factor for teaspoons (5 mL), and 105 mL the factor for tablespoons (15 mL).</p><p><b>Takeaway:</b> 1 oz = 30 mL, 1 tablespoon = 15 mL, and 1 teaspoon = 5 mL.</p>"
+    },
+    {
+      "id": "acl-68",
+      "type": "mc",
+      "topic": "Medication math",
+      "stem": "A client weighs 187 lb. How many kilograms does the client weigh?",
+      "options": ["8.5 kg", "85 kg", "93.5 kg", "411.4 kg"],
+      "answer": 1,
+      "rationale": "<p>1 kg = 2.2 lb, and a kilogram is the larger unit, so divide by 2.2: 187 ÷ 2.2 = <b>85 kg</b>.</p><p>411.4 kg comes from multiplying by 2.2 instead of dividing. 93.5 kg comes from dividing by 2 instead of 2.2, and 8.5 kg from a slipped decimal point.</p><p><b>Takeaway:</b> lb → kg: divide by 2.2, so the number of kilograms is smaller than the number of pounds.</p>"
+    },
+    {
+      "id": "acl-69",
+      "type": "mc",
+      "topic": "Medication math",
+      "stem": "A child weighs 18 kg. How many pounds does the child weigh?",
+      "options": ["8.2 lb", "18 lb", "36 lb", "39.6 lb"],
+      "answer": 3,
+      "rationale": "<p>1 kg = 2.2 lb, so multiply by 2.2: 18 × 2.2 = <b>39.6 lb</b>.</p><p>8.2 lb comes from dividing by 2.2 instead of multiplying, 36 lb from multiplying by 2 instead of 2.2, and 18 lb leaves the kilograms unconverted.</p><p><b>Takeaway:</b> kg → lb: multiply by 2.2, so the number of pounds is larger than the number of kilograms.</p>"
     },
     {
       "id": "acl-72",
@@ -5637,6 +5523,34 @@
       "rationale": "<p>1 mg = 1,000 mcg, so multiply: {mg} × 1,000 = <b>{answer} mcg</b>.</p><p>Dividing is a mistake: micrograms are smaller, so there are more of them.</p><p><b>Takeaway:</b> mg to mcg: × 1,000.</p>"
     },
     {
+      "id": "mx4-19",
+      "type": "fill",
+      "topic": "Medication math",
+      "level": 2,
+      "vars": {"lb": [134, 150, 163, 176, 205]},
+      "stem": "A client weighs {lb} lb. How many kilograms does the client weigh?",
+      "answer": "=lb / 2.2",
+      "decimals": 1,
+      "unit": "kg",
+      "round": "to the nearest tenth",
+      "strictZeros": true,
+      "rationale": "<p>1 kg = 2.2 lb, so divide by 2.2: {lb} ÷ 2.2 = {=round(lb / 2.2, 2)}, which rounds to <b>{answer} kg</b>.</p><p>Multiplying by 2.2 is a mistake: it gives a number bigger than the pounds, and a weight in kilograms is the smaller number.</p><p><b>Takeaway:</b> lb to kg: ÷ 2.2.</p>"
+    },
+    {
+      "id": "mx4-20",
+      "type": "fill",
+      "topic": "Medication math",
+      "level": 2,
+      "vars": {"kg": [3.5, 12, 18.5, 25]},
+      "stem": "A child weighs {kg} kg. How many pounds does the child weigh?",
+      "answer": "=kg * 2.2",
+      "decimals": 1,
+      "unit": "lb",
+      "round": "to the nearest tenth",
+      "strictZeros": true,
+      "rationale": "<p>1 kg = 2.2 lb, so multiply: {kg} × 2.2 = <b>{answer} lb</b>. A whole number is written without a trailing zero.</p><p>Dividing by 2.2 is a mistake: pounds are the smaller unit, so there are more of them.</p><p><b>Takeaway:</b> kg to lb: × 2.2.</p>"
+    },
+    {
       "id": "mx4-24",
       "type": "fill",
       "topic": "Medication math",
@@ -6135,6 +6049,31 @@
       "options": ["{=d * 4 / 1000} g", "{=d * 4} g", "{=d * 6 / 1000} g", "{=d / 1000} g"],
       "answer": 0,
       "rationale": "<p>q6h is every 6 hours: 24 ÷ 6 = 4 doses. {d} × 4 = {=d * 4} mg, and mg ÷ 1,000 = g: <b>{=d * 4 / 1000} g</b>.</p><p><b>{=d * 6 / 1000} g</b> reads q6h as 6 doses. <b>{=d / 1000} g</b> is one dose, and <b>{=d * 4} g</b> forgets to change mg to g.</p><p><b>Takeaway:</b> Doses a day first, then mg ÷ 1,000 = g.</p>"
+    },
+    {
+      "id": "mx4-72",
+      "type": "fill",
+      "topic": "Medication math",
+      "level": 2,
+      "vars": {"g": [0.8, 1.2, 1.5, 2.3]},
+      "stem": "A client with heart failure has gained {g} kg since yesterday. How many pounds should the nurse report?",
+      "answer": "=g * 2.2",
+      "decimals": 1,
+      "unit": "lb",
+      "round": "to the nearest tenth",
+      "strictZeros": true,
+      "rationale": "<p>1 kg = 2.2 lb, so multiply: {g} × 2.2 = {=round(g * 2.2, 2)}, which rounds to <b>{answer} lb</b>.</p><p>Dividing by 2.2 is a mistake: pounds are the smaller unit, so the number gets bigger.</p><p><b>Takeaway:</b> kg to lb: × 2.2; lb to kg: ÷ 2.2.</p>"
+    },
+    {
+      "id": "mx4-76",
+      "type": "mc",
+      "topic": "Medication math",
+      "level": 3,
+      "vars": {"lb": [6, 7, 8], "oz": [8, 12]},
+      "stem": "A newborn weighs {lb} lb {oz} oz. Which weight in kilograms should the nurse record?",
+      "options": ["{=round(lb / 2.2, 1)} kg", "{=round((lb + oz / 16) * 2.2, 1)} kg", "{=round((lb + oz / 16) / 2.2, 1)} kg", "{=round((lb + oz / 10) / 2.2, 1)} kg"],
+      "answer": 2,
+      "rationale": "<p>A pound has <b>16 ounces</b>, so {oz} oz = {=oz / 16} lb, and the newborn weighs {=lb + oz / 16} lb. Then ÷ 2.2: <b>{=round((lb + oz / 16) / 2.2, 1)} kg</b>.</p><p><b>{=round((lb + oz / 10) / 2.2, 1)} kg</b> treats the ounces as a decimal, as if a pound had 10 ounces. <b>{=round(lb / 2.2, 1)} kg</b> leaves out the ounces, and <b>{=round((lb + oz / 16) * 2.2, 1)} kg</b> multiplies instead of dividing.</p><p><b>Takeaway:</b> Ounces ÷ 16 = pounds; then pounds ÷ 2.2 = kg.</p>"
     },
     {
       "id": "mx4-81",
